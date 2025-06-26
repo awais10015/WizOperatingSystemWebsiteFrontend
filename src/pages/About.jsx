@@ -13,7 +13,7 @@ const About = () => {
           WIZ OS is a modern, fast, and secure operating system designed for efficiency and customization.
           Built with cutting-edge technology, WIZ OS ensures seamless performance for developers, creators, and everyday users.
         </p>
-
+<div></div>
         <h2 className="text-2xl sm:text-3xl font-semibold text-gray-800 mb-5">
           Key Features
         </h2>
